@@ -3,7 +3,7 @@
 
 *A first-semester textbook, written as Jupyter notebooks*
 
-**Author:** Rishabh Aryan  
+**Author:** Er. Rishabh Aryan  
 **Licence:** MIT  
 **Copyright © 2026 Er. Rishabh Aryan**
 
@@ -13,7 +13,7 @@
 
 **Author · Scholar Profile:** [Rishabh Aryan](https://rishabh-bgp.github.io/scholar-profile/)
 
-**Rishabh Aryan**  
+**Er. Rishabh Aryan**  
 M.Tech (Artificial Intelligence and Data Science)  
 Department of Computer Science and Engineering  
 Indian Institute of Information Technology, Bhagalpur (Bihar), India
