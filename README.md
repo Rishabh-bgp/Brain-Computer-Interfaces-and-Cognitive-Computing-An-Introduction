@@ -11,6 +11,8 @@
 
 ## Author
 
+**Author · Scholar Profile:** [Rishabh Aryan](https://rishabh-bgp.github.io/scholar-profile/)
+
 **Er. Rishabh Aryan**  
 M.Tech (Artificial Intelligence and Data Science)  
 Department of Computer Science and Engineering  
